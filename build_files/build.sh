@@ -2,6 +2,11 @@
 
 set -ouex pipefail
 
+sed -i 's/^NAME=.*/NAME="TwinLeaf Desktop"/' /usr/lib/os-release
+sed -i 's/^PRETTY_NAME=.*/PRETTY_NAME="TwinLeaf Desktop 45 (City Of Jiayu)"/' /usr/lib/os-release
+sed -i 's/^VERSION=.*/VERSION="45 (City Of Jiayu)"/' /usr/lib/os-release
+
+
 # Copy the contents of system_files/ of the git repo to /
 cp -avf "/ctx/system_files"/. /
 
